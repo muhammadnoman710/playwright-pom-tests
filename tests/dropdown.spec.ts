@@ -30,6 +30,7 @@ test('User can select lang from dropdown', async ({ page }) => {
 
   await dropdownPage.open();
   await dropdownPage.selectProgramLang();
+  console.log(dropdownPage.selectProgramLang);
 
   await expect(page).toHaveURL(/dropdown/);
 });
